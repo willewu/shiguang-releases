@@ -3,8 +3,7 @@
   "versionName": "1.21.0",
   "apkUrl": "https://github.com/willewu/shiguang-releases/releases/download/v1.21.0/app-debug.apk",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/willewu/shiguang-releases/releases/download/v1.21.0/app-debug.apk",
-    "https://gh-proxy.com/https://github.com/willewu/shiguang-releases/releases/download/v1.21.0/app-debug.apk"
+    "https://ghproxy.net/https://github.com/willewu/shiguang-releases/releases/download/v1.21.0/app-debug.apk"
   ],
   "sha256": "ccae08dd289a407238878fc9fdfa2d54c1f6cb21261cb4ac3f59a4cc6f0fde55",
   "changelog": "- 国际金价「近1个月」「近3个月」新增箱型图：每天一根须线（当日最高/最低）+ 箱体 + 箱内横线（中值）\n- 新增「箱型图 / 折线」切换，默认箱型图；按住某天显示「日期 · 高 · 低 · 中值」，全屏同样支持\n- 口径：日线只有开/高/低/收四个价，箱体＝四价排序后中间两个价位，中值＝两者平均；「近5日分钟」的 5 个交易日用真 25%–75% 分位与分钟收盘中位数\n- 两个数据源都不提供成交均价（东财日K 量/额恒为 0，trends2 每分钟的量/额/均也是 0），界面写明「中值不等于成交均价」\n- 近半年/近1年一天一格太密，仍只画折线\n- 数据全部来自本机已有缓存，不新增任何联网请求\n- 新增 13 条箱型统计单测（分位数插值、两种口径、极值取分钟内高低、换算后顺序不变量）",

@@ -1,11 +1,11 @@
 {
-  "versionCode": 52,
-  "versionName": "1.21.1",
-  "apkUrl": "https://github.com/willewu/shiguang-releases/releases/download/v1.21.1/app-debug.apk",
+  "versionCode": 53,
+  "versionName": "1.21.2",
+  "apkUrl": "https://github.com/willewu/shiguang-releases/releases/download/v1.21.2/app-debug.apk",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/willewu/shiguang-releases/releases/download/v1.21.1/app-debug.apk"
+    "https://ghproxy.net/https://github.com/willewu/shiguang-releases/releases/download/v1.21.2/app-debug.apk"
   ],
-  "sha256": "a32d3711f71e895bec6ae7b477f4fe0a198a824e823c8c56c907de30a7da034f",
-  "changelog": "- 国际金价图表补纵坐标刻度：左侧独立刻度列显示 最高 / 中值 / 最低 三档范围\n- 刻度画在独立的 56dp 左侧空白列里，曲线画布整体右移，绝不压住曲线\n- 刻度位置与画布 y(v) 同一映射（含上下 5% 留白），三行数字正好落在对应价位高度上\n- 「实时」今日分时、近5日分钟、折线、箱型图四种图都加；卡片内与全屏同一套代码\n- 数值跟随当前单位（美元/盎司或元/克）；右上角最高/最低角标保留（多带发生时刻）\n- 纯展示改动，不新增联网、不改数据结构",
+  "sha256": "fb2b2e1e5a6b5b581beb2f9fe09501d24732c0d6b58a0b5ac9a6cbdc241e5a04",
+  "changelog": "- 修复「元/克」切换看似失败：根因是汇率只在手动刷新时拉，没汇率时胶囊高亮元/克但数值退回美元\n- 点「元/克」若本地无汇率立刻自动拉取（约 3 KB），拉到后换算并落缓存\n- 胶囊正下方显示拉取中状态 / 失败红字原因 + 「重试」按钮，不再静默退回美元\n- 上次选了元/克进页面若仍无汇率会自动补拉；手动刷新时汇率失败也记入该提示\n- 底部汇率说明只在有汇率时显示",
   "minSupported": 1
 }

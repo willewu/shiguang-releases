@@ -1,11 +1,11 @@
 {
-  "versionCode": 53,
-  "versionName": "1.21.2",
-  "apkUrl": "https://github.com/willewu/shiguang-releases/releases/download/v1.21.2/app-debug.apk",
+  "versionCode": 54,
+  "versionName": "1.21.3",
+  "apkUrl": "https://github.com/willewu/shiguang-releases/releases/download/v1.21.3/app-debug.apk",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/willewu/shiguang-releases/releases/download/v1.21.2/app-debug.apk"
+    "https://ghproxy.net/https://github.com/willewu/shiguang-releases/releases/download/v1.21.3/app-debug.apk"
   ],
-  "sha256": "fb2b2e1e5a6b5b581beb2f9fe09501d24732c0d6b58a0b5ac9a6cbdc241e5a04",
-  "changelog": "- 修复「元/克」切换看似失败：根因是汇率只在手动刷新时拉，没汇率时胶囊高亮元/克但数值退回美元\n- 点「元/克」若本地无汇率立刻自动拉取（约 3 KB），拉到后换算并落缓存\n- 胶囊正下方显示拉取中状态 / 失败红字原因 + 「重试」按钮，不再静默退回美元\n- 上次选了元/克进页面若仍无汇率会自动补拉；手动刷新时汇率失败也记入该提示\n- 底部汇率说明只在有汇率时显示",
+  "sha256": "f2a36611b433a654449517c08c6e8bb642f08a4b4e41796ea7d2789a76daceb8",
+  "changelog": "- 修复开 VPN 后「检查更新」报 HTTP 403：GitHub 匿名接口按出口 IP 限 60 次/小时，VPN 共享 IP 常被耗尽\n- 检查清单自动回退：GitHub API 地址 → raw.githubusercontent.com → ghproxy.net 转 raw → fastly.jsdelivr.net（后三个不占 API 额度）\n- 只从配置的 GitHub 地址派生同仓库回退源；自定义非 GitHub 地址只试它自己，绝不串到别的仓库\n- 全部失败时报错列出各源结果，遇 403 附「换节点 / 关 VPN / 稍后重试」建议；下载后仍校验 SHA-256\n- 注意：旧版需先关 VPN 或用镜像链接装上本版，之后开 VPN 也能检查更新",
   "minSupported": 1
 }
